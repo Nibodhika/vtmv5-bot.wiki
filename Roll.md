@@ -1,3 +1,7 @@
+# roll [amount=1] [difficulty=1] {hunger}
+
+Roll is used to roll dice, you can pass an amount, difficulty and (if you're a GM) hunger.
+
 # Parameters
 
 ## amount
