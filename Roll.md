@@ -6,7 +6,7 @@ Roll is used to roll dice, you can pass an amount, difficulty and (if you're a G
 
 ## amount
 
-Amount can be either a number or a sum of attributes, e.g. "!roll str+brawl" would roll 5 dice for a character with 3 strength and 2 brawl. You can also add modifiers, e.g. "!roll str+brawl+2" (7 dice) or penalities "!roll str+brawl-1" (4 dice)
+Amount can be either a number or a sum of attributes, e.g. `!roll str+brawl` would roll 5 dice for a character with 3 strength and 2 brawl. You can also add modifiers, e.g. `!roll str+brawl+2` (7 dice) or penalities `!roll str+brawl-1` (4 dice)
 
 ## difficulty
 
