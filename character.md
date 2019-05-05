@@ -30,7 +30,7 @@ Removes a given advantage or thin blood advantage
 
 # Reply
 
-When no option is passed the character sheet is printed, an example of a sheet printed this way is presented below
+When no option is passed the character sheet is printed, an example of a sheet printed this way is presented below  
 [[img/character_sheet.png]]
 
 If a parameter was given the reply is similar to:
