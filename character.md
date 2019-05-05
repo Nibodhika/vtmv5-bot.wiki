@@ -27,3 +27,13 @@ Adds an advantage or thin blood advantage to the player, the format is `<advanta
 You can also use "r", e.g. `!character @player r allies`
 
 Removes a given advantage or thin blood advantage
+
+# Reply
+
+When no option is passed the character sheet is printed, an example of a sheet printed this way is presented below
+[[img/character_sheet.png]]
+
+If a parameter was given the reply is similar to:
+```
+@Nibodhika, John Doe now has 1 academics
+```
