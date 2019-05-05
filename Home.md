@@ -15,7 +15,7 @@ Below you can see a list of commands each with it's own page with a more thoroug
 * [help [topic] [specification]](help)
 * [roll [amount=1] [difficulty=1] {hunger}](roll)
 * [reroll [type or values=fail]](reroll)
-* [hunger [who=author] {option} {amount}](hunger)
+* [hunger [who=author] {option} {amount=1}](hunger)
 * [health [who=author] {option} {amount} {type=superficial}](health)
 * [willpower [who=author] {option} {amount} {type=superficial}](willpower)
 * [character [who=author] {option} {what} {value} {specification}](character)
