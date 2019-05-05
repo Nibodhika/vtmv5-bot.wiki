@@ -37,7 +37,7 @@ Either superficial (or s) or aggravated (or a), default if superficial if no giv
 The reply mentions the player and how many health points he has left and the total, and prints a health bar similar to the one on the character sheet below. e.g.
 
 ```
-@Player is at 2/5
+@Player is at 2/5 Health
 [X][/][/][ ][ ]
 ```
 For a player with 5 total health points that currently has one aggravated damage and 2 superficial ones
