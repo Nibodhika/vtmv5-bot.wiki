@@ -12,17 +12,17 @@ Regular who parameter
 One of the following:
 
 ### increase
-You can also use "inc", or "i". e.g. "!hunger @player i 2"
+You can also use "inc", or "i". e.g. `!hunger @player i 2`
 
 Increases the hunger of the player by the amount passed as the next parameter, or 1 not passed
 
 ### decrease
-You can also use "dec", or "d". e.g. "!hunger @player d 3"
+You can also use "dec", or "d". e.g. `!hunger @player d 3`
 
 Decreases the hunger of the player by the amount passed as the next parameter, or 1 not passed
 
 ### set
-You can also use "s". e.g. "!hunger @player s 4"
+You can also use "s". e.g. `!hunger @player s 4`
 
 Sets the hunger of the player to the amount passed as the next parameter, or 1 not passed
 
