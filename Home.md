@@ -25,4 +25,4 @@ Below you can see a list of commands each with it's own page with a more thoroug
 * [rouse [amount=1]](rouse)
 * [frenzy [difficulty=1]](frenzy)
 * [status [who=author]](status)
-* [humanity [who=author] [option] [value]](humanity)
+* [humanity [who=author] [option] [value=1]](humanity)
